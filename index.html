@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sovereign Intelligence - Architecting the Cognitive Enterprise</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#00687e",
+                        "primary": "#742fe5",
+                        "primary-container": "#ceb5ff",
+                        "tertiary-dim": "#395d06",
+                        "secondary-fixed": "#b4ebff",
+                        "on-secondary-container": "#005a6d",
+                        "inverse-surface": "#0b0e14",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#68001f",
+                        "primary-dim": "#681ad9",
+                        "on-tertiary-fixed": "#2c4b00",
+                        "surface-container-low": "#f0f3fd",
+                        "on-tertiary-fixed-variant": "#446914",
+                        "surface-container-highest": "#dce3f1",
+                        "on-secondary-fixed": "#004656",
+                        "surface-container": "#eaeef9",
+                        "outline-variant": "#abb2bf",
+                        "on-tertiary-container": "#3b5f08",
+                        "inverse-primary": "#a476ff",
+                        "on-primary-fixed": "#340078",
+                        "secondary-fixed-dim": "#84e1ff",
+                        "primary-fixed-dim": "#c2a4ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#d3daea",
+                        "error-container": "#f76a80",
+                        "outline": "#747b87",
+                        "on-error": "#fff7f7",
+                        "background": "#f8f9ff",
+                        "surface": "#f8f9ff",
+                        "error-dim": "#770326",
+                        "tertiary-container": "#c9f791",
+                        "surface-variant": "#dce3f1",
+                        "on-secondary": "#f1faff",
+                        "surface-tint": "#742fe5",
+                        "secondary-container": "#b4ebff",
+                        "on-primary-container": "#4d00ac",
+                        "on-primary": "#fdf7ff",
+                        "tertiary-fixed": "#c9f791",
+                        "on-surface": "#2c333d",
+                        "secondary-dim": "#005b6f",
+                        "surface-container-high": "#e3e8f5",
+                        "primary-fixed": "#ceb5ff",
+                        "on-primary-fixed-variant": "#5800c2",
+                        "tertiary": "#446914",
+                        "on-tertiary": "#eeffd4",
+                        "error": "#ac3149",
+                        "on-surface-variant": "#585f6b",
+                        "on-background": "#2c333d",
+                        "on-secondary-fixed-variant": "#00647a",
+                        "inverse-on-surface": "#9a9da4",
+                        "tertiary-fixed-dim": "#bbe885"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Be Vietnam Pro", "sans-serif"],
+                        "label": ["Space Grotesk", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Luminous Background Effects -->
+<div class="fixed inset-0 pointer-events-none z-[-1]">
+<div class="absolute top-[-10%] right-[-5%] w-[800px] h-[800px] rounded-full bg-primary-container opacity-10 blur-[100px]"></div>
+<div class="absolute bottom-[-10%] left-[-5%] w-[600px] h-[600px] rounded-full bg-secondary-container opacity-10 blur-[100px]"></div>
+</div>
+<!-- TopNavBar (Shared Component) -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-8 py-4 max-w-full bg-white/55 dark:bg-white/5 backdrop-blur-[20px] saturate-[180%] shadow-[0_20px_40px_rgba(116,47,229,0.08)]">
+<a href="index.html"><div class="text-xl font-bold text-[#742fe5] dark:text-white font-headline tracking-tight">Sovereign Intelligence</div></a>
+<nav class="hidden md:flex items-center gap-8 font-headline text-base tracking-tight">
+<!-- No active state for Home per prompt -->
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#742fe5] transition-all duration-300" href="solutions.html">Solutions</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#742fe5] transition-all duration-300" href="methodology.html">Methodology</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#742fe5] transition-all duration-300" href="research.html">Research</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-[#742fe5] transition-all duration-300" href="insights.html">Insights</a>
+</nav>
+<div class="flex items-center">
+<button class="bg-gradient-to-b from-primary to-primary-dim text-on-primary px-6 py-2.5 rounded-full font-headline font-semibold text-sm hover:-translate-y-[2px] hover:shadow-[0_10px_20px_rgba(116,47,229,0.2)] transition-all duration-300">Consult Agent</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-6 md:px-12 lg:px-24">
+<!-- Hero Section -->
+<section class="relative min-h-[716px] flex flex-col justify-center items-start w-full max-w-7xl mx-auto mb-32">
+<div class="absolute inset-0 z-[-1] bg-gradient-to-br from-[#F5F7FF] to-transparent rounded-[3rem] opacity-70 blur-[40px]"></div>
+<div class="max-w-4xl">
+<h1 class="font-headline text-[3.5rem] md:text-[5rem] font-bold leading-[1.1] tracking-tight text-on-surface mb-8">
+                    Architecting the <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Cognitive Enterprise</span>
+</h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant leading-relaxed max-w-2xl mb-12">
+                    We operationalize large language models for high-stakes environments, transforming computational potential into definitive strategic advantage.
+                </p>
+<div class="flex flex-wrap items-center gap-6">
+<button class="bg-gradient-to-b from-primary to-primary-dim text-on-primary px-8 py-4 rounded-full font-headline font-bold text-lg shadow-[0_20px_40px_rgba(116,47,229,0.15)] hover:-translate-y-[2px] hover:shadow-[0_25px_50px_rgba(116,47,229,0.25)] transition-all duration-300 flex items-center gap-2">
+                        Begin Assessment
+                        <span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+<button class="bg-white/50 backdrop-blur-md text-primary px-8 py-4 rounded-full font-headline font-semibold text-lg hover:bg-white/70 transition-all duration-300 border border-outline-variant/10">
+                        Explore Framework
+                    </button>
+</div>
+</div>
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-1/3 hidden lg:block pointer-events-none opacity-40">
+<!-- Decorative abstract geometry representing cognitive models -->
+<svg fill="none" viewbox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+<circle cx="200" cy="200" r="150" stroke="#ceb5ff" stroke-dasharray="4 4" stroke-width="1"></circle>
+<circle cx="200" cy="200" r="100" stroke="#742fe5" stroke-width="0.5"></circle>
+<path d="M50 200 Q 200 50 350 200" fill="none" stroke="#b4ebff" stroke-width="1"></path>
+<path d="M50 200 Q 200 350 350 200" fill="none" stroke="#b4ebff" stroke-width="1"></path>
+</svg>
+</div>
+</section>
+<!-- The Robustness Framework (Glassmorphic Cards) -->
+<section class="w-full max-w-7xl mx-auto mb-40">
+<div class="mb-16">
+<span class="font-label text-sm font-semibold tracking-widest uppercase text-primary mb-4 block">Core Methodology</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface">The Robustness Framework</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Shared Background Glow for Grid -->
+<div class="absolute inset-0 bg-primary-container/5 blur-[80px] z-[-1] rounded-full"></div>
+<!-- Card 1: Security -->
+<div class="bg-white/55 dark:bg-white/5 backdrop-blur-[20px] saturate-[180%] p-10 rounded-lg shadow-[0_20px_40px_rgba(116,47,229,0.05)] hover:-translate-y-2 transition-transform duration-500 group relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/20 rounded-bl-full blur-[20px]"></div>
+<div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center mb-8 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">shield_lock</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-4">Security Architecture</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Deterministic grounding and prompt injection mitigation. We build defensive perimeters around inference engines to ensure data sovereignity.
+                    </p>
+</div>
+<!-- Card 2: Skill -->
+<div class="bg-white/55 dark:bg-white/5 backdrop-blur-[20px] saturate-[180%] p-10 rounded-lg shadow-[0_20px_40px_rgba(0,104,126,0.05)] hover:-translate-y-2 transition-transform duration-500 group relative overflow-hidden mt-0 md:mt-12">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary-container/20 rounded-bl-full blur-[20px]"></div>
+<div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center mb-8 text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">psychology</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-4">Domain Skill Mapping</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Fine-tuning and RAG optimization tailored to specific vertical ontologies. Generalist models transition to hyper-specialized expert systems.
+                    </p>
+</div>
+<!-- Card 3: Performance -->
+<div class="bg-white/55 dark:bg-white/5 backdrop-blur-[20px] saturate-[180%] p-10 rounded-lg shadow-[0_20px_40px_rgba(116,47,229,0.05)] hover:-translate-y-2 transition-transform duration-500 group relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container/20 rounded-bl-full blur-[20px]"></div>
+<div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center mb-8 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl">speed</span>
+</div>
+<h3 class="font-headline text-2xl font-bold text-on-surface mb-4">Inference Performance</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                        Latency optimization and token-economics. Deploying quantized models on localized infrastructure for deterministic, low-latency execution.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Strategic Imperative (Editorial Layout) -->
+<section class="w-full max-w-7xl mx-auto mb-32 bg-surface-container-low rounded-[3rem] p-12 md:p-24 relative overflow-hidden">
+<!-- Ambient Glow -->
+<div class="absolute top-[-20%] left-[-10%] w-[50%] h-[140%] bg-surface-container-lowest opacity-50 blur-[60px] transform rotate-12"></div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 relative z-10">
+<div class="flex flex-col justify-center">
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface mb-8 leading-[1.1]">
+                        The cost of inaction is <span class="text-primary italic">asymmetric.</span>
+</h2>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8 font-light">
+                        Deploying uncalibrated foundational models introduces non-deterministic risk. However, failing to deploy cedes cognitive leverage to competitors. Our mandate is to thread this needle—providing the rigorous engineering required for confident, large-scale deployment.
+                    </p>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<span class="font-label text-on-surface font-semibold block mb-1">Proprietary Alignment</span>
+<span class="font-body text-sm text-on-surface-variant">Models aligned to your distinct corporate risk tolerances.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<div>
+<span class="font-label text-on-surface font-semibold block mb-1">Evidentiary Audit Trails</span>
+<span class="font-body text-sm text-on-surface-variant">Traceable decision trees for all AI-generated assertions.</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="relative min-h-[400px] rounded-lg overflow-hidden flex items-center justify-center bg-surface-container-highest/30">
+<div class="w-full h-full absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10"></div>
+<!-- Minimalist visual representation of data sorting -->
+<div class="relative w-full max-w-sm aspect-square">
+<div class="absolute top-1/4 left-1/4 w-32 h-32 bg-white/40 backdrop-blur-md rounded-xl border border-white/50 shadow-lg transform -rotate-6 transition-transform hover:rotate-0 duration-500"></div>
+<div class="absolute top-1/3 left-1/3 w-40 h-40 bg-white/60 backdrop-blur-md rounded-xl border border-white/50 shadow-xl transform rotate-3 transition-transform hover:rotate-0 duration-500"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/4 w-48 h-48 bg-white/80 backdrop-blur-lg rounded-xl border border-white/50 shadow-2xl flex items-center justify-center transform rotate-12 transition-transform hover:rotate-0 duration-500">
+<span class="material-symbols-outlined text-6xl text-primary opacity-50">data_exploration</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full px-12 py-16 grid grid-cols-1 md:grid-cols-3 gap-12 bg-[#f0f3fd] dark:bg-[#0D0F1A] font-['Plus_Jakarta_Sans'] text-sm leading-relaxed full-width rounded-t-[2rem]">
+<div class="flex flex-col gap-6">
+<a href="index.html"><div class="text-lg font-bold text-[#742fe5] dark:text-white">Sovereign Intelligence</div></a>
+<p class="text-slate-600 dark:text-slate-400">Architecting the cognitive layer for the modern enterprise.</p>
+<div class="text-slate-600 dark:text-slate-400 mt-auto">© 2024 Sovereign Intelligence. All rights reserved.</div>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-semibold text-on-surface mb-2">Practice Areas</span>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="solutions/strategic-advisory.html">Strategic Advisory</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="solutions/framework-implementation.html">Framework Implementation</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="solutions/risk-assessment.html">Risk Assessment</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-semibold text-on-surface mb-2">Resources &amp; Legal</span>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="methodology.html">Methodology</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="research.html">Research</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="insights.html">Insights</a>
+<div class="w-full h-px bg-outline-variant/20 my-2"></div>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="#">Privacy Protocol</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#742fe5] transition-colors" href="#">Ethics Charter</a>
+</div>
+</footer>
+</body></html>

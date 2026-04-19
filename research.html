@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sovereign Intelligence - Research</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Space+Grotesk:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#4d00ac",
+                        "on-primary": "#fdf7ff",
+                        "secondary-container": "#b4ebff",
+                        "surface-tint": "#742fe5",
+                        "surface-variant": "#dce3f1",
+                        "on-secondary": "#f1faff",
+                        "tertiary-container": "#c9f791",
+                        "surface": "#f8f9ff",
+                        "error-dim": "#770326",
+                        "background": "#f8f9ff",
+                        "on-error": "#fff7f7",
+                        "outline": "#747b87",
+                        "surface-dim": "#d3daea",
+                        "error-container": "#f76a80",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#c2a4ff",
+                        "secondary-fixed-dim": "#84e1ff",
+                        "tertiary-fixed-dim": "#bbe885",
+                        "inverse-on-surface": "#9a9da4",
+                        "on-secondary-fixed-variant": "#00647a",
+                        "on-background": "#2c333d",
+                        "on-surface-variant": "#585f6b",
+                        "on-tertiary": "#eeffd4",
+                        "error": "#ac3149",
+                        "tertiary": "#446914",
+                        "surface-container-high": "#e3e8f5",
+                        "primary-fixed": "#ceb5ff",
+                        "on-primary-fixed-variant": "#5800c2",
+                        "secondary-dim": "#005b6f",
+                        "on-surface": "#2c333d",
+                        "tertiary-fixed": "#c9f791",
+                        "surface-container-low": "#f0f3fd",
+                        "on-tertiary-fixed": "#2c4b00",
+                        "primary-dim": "#681ad9",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#68001f",
+                        "inverse-surface": "#0b0e14",
+                        "on-secondary-container": "#005a6d",
+                        "tertiary-dim": "#395d06",
+                        "secondary-fixed": "#b4ebff",
+                        "primary-container": "#ceb5ff",
+                        "primary": "#742fe5",
+                        "secondary": "#00687e",
+                        "on-primary-fixed": "#340078",
+                        "inverse-primary": "#a476ff",
+                        "on-tertiary-container": "#3b5f08",
+                        "outline-variant": "#abb2bf",
+                        "surface-container": "#eaeef9",
+                        "on-secondary-fixed": "#004656",
+                        "surface-container-highest": "#dce3f1",
+                        "on-tertiary-fixed-variant": "#446914"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #f8f9ff; color: #2c333d; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .label-text { font-family: 'Space Grotesk', monospace; }
+        
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+        }
+        
+        .ambient-glow {
+            background: radial-gradient(circle at center, rgba(116, 47, 229, 0.08) 0%, transparent 70%);
+        }
+        
+        .shadow-luminous {
+            box-shadow: 0 20px 40px rgba(116, 47, 229, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col relative">
+<!-- Ambient Background Glows -->
+<div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+<div class="absolute top-[-10%] right-[-5%] w-[60vw] h-[60vw] rounded-full bg-primary-container/20 blur-[120px]"></div>
+<div class="absolute bottom-[20%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-secondary-fixed/20 blur-[100px]"></div>
+</div>
+<!-- TopNavBar from JSON -->
+<nav class="sticky top-0 z-50 flex justify-between items-center px-8 py-3 bg-white/55 backdrop-blur-[20px] saturate-[180%] font-['Plus_Jakarta_Sans'] text-sm tracking-tight rounded-full mt-6 mx-auto w-[92%] max-w-7xl shadow-[0_20px_40px_rgba(116,47,229,0.08)] transition-all duration-300">
+<div class="flex items-center gap-2 text-[#742fe5]">
+<span class="text-xl font-bold tracking-tighter">Sovereign Intelligence</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300" href="solutions.html">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300" href="methodology.html">Methodology</a>
+<a class="text-[#742fe5] font-semibold border-b-2 border-[#742fe5] pb-1 hover:text-[#742fe5] transition-all duration-300" href="research.html">Research</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300" href="insights.html">Insights</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#742fe5] cursor-pointer hover:scale-110 transition-transform">search</span>
+<button class="bg-gradient-to-r from-primary to-primary-dim text-white px-6 py-2 rounded-full font-semibold shadow-luminous hover:-translate-y-[2px] transition-all duration-300 scale-95 active:scale-90">
+                Connect
+            </button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pt-24 pb-32 flex flex-col gap-32">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7 flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low text-primary w-fit shadow-sm">
+<span class="material-symbols-outlined text-sm">science</span>
+<span class="label-text text-xs uppercase tracking-widest font-semibold">The Intelligence Lab</span>
+</div>
+<h1 class="font-headline text-5xl md:text-7xl font-bold leading-[1.1] text-on-surface tracking-tight">
+                    Beyond the event horizon of <span class="text-primary relative inline-block">applied thought.<div class="absolute bottom-2 left-0 w-full h-3 bg-primary-container/40 -z-10 rounded-full blur-sm"></div></span>
+</h1>
+<p class="text-xl text-on-surface-variant font-light max-w-2xl leading-relaxed">
+                    Exploring quantum-resistant cognitive architectures and the ethical frameworks required for true synthetic sovereignty.
+                </p>
+<div class="flex gap-4 mt-4">
+<button class="bg-gradient-to-r from-primary to-primary-dim text-white px-8 py-4 rounded-full font-semibold shadow-luminous hover:-translate-y-[2px] transition-all duration-300 flex items-center gap-2">
+                        Explore Publications <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative h-[500px] w-full rounded-[3rem] overflow-hidden shadow-luminous bg-surface-container-highest group">
+<img alt="Abstract visualization of quantum computing with glowing purple and blue nodes connected by delicate light strands against a clean white background" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 mix-blend-multiply" data-alt="Abstract visualization of quantum computing with glowing purple and blue nodes connected by delicate light strands against a clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-sAzQ3qCxpNwq1b6-EfFs7Ghroew6NSAaPzojiFcAUwgWCrKymLNQr1exPqzu0_uzSPqZDamfN2E4xGYlVstvZUoAmC3dYjMFiC1Tr3FPXO21eRyd5mSqVSVkEJ613n4JO04LVIlKcJ4xlo3Lwpklu75e3nSsOVOla0ddUIQH0eDcalNummPjznvMY2IzFommyuo9LCzLiiV6IG9WzZUJGA2qHSLPXT-6cFPeOFMaxWrw6HJhZ2yOKc5fQ1hYwKDFzDVjyvdav_I"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay"></div>
+</div>
+</section>
+<!-- Featured Research Bento Grid -->
+<section class="flex flex-col gap-12">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6">
+<div>
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface">Current Vectors</h2>
+<p class="text-on-surface-variant mt-2">Active areas of investigation within the Lab.</p>
+</div>
+<button class="bg-surface-container-lowest text-primary px-6 py-2 rounded-full font-medium shadow-sm hover:shadow-md transition-all duration-300 border border-outline-variant/15 text-sm">
+                    View Archive
+                </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 auto-rows-[minmax(300px,_auto)]">
+<!-- Large Card -->
+<div class="md:col-span-8 glass-panel rounded-[2rem] p-10 flex flex-col justify-between shadow-luminous border-0 hover:-translate-y-1 transition-all duration-500 group relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/20 rounded-full blur-[60px] -translate-y-1/2 translate-x-1/3"></div>
+<div class="relative z-10 flex flex-col gap-6 h-full">
+<div class="flex justify-between items-start">
+<span class="label-text text-xs text-primary bg-primary/10 px-3 py-1 rounded-full">Quantum Resilience</span>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors">north_east</span>
+</div>
+<div class="mt-auto">
+<h3 class="font-headline text-3xl font-bold mb-4 leading-tight">Post-Quantum Cryptographic Frameworks for Autonomous Systems</h3>
+<p class="text-on-surface-variant line-clamp-3 mb-6">Developing resilient communication protocols for distributed AI nodes operating in environments vulnerable to quantum decryption methodologies.</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Portrait of female researcher in soft studio lighting" class="w-full h-full object-cover" data-alt="Portrait of female researcher in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDljgXayrm2L8MhQahY6r9VH0mKU2KnKz3nzNV7GVQOqbe_Az9bgYprtuz1Z8jmnvQfNRBalpVlFdr-BxMNgJwZp1wS0CYO3F-BFO1qF2---fm9Xwasw2dMFhypMkEVlg8mxu2FTcwJcT6dlU2-oSarsZaDb2D0FOzK7MbS9R8bSx7RPs3EVwKoeE9dSM-jf9_Sb-0vpwBU3VF4Yf-J9ODpuNl9zyUa0AYxMdXSfXwsZ4bBeeekhbS2f37MfvUNnaCO923Q9PFBKTs"/>
+</div>
+<div>
+<p class="text-sm font-medium">Dr. Elena Rostova</p>
+<p class="label-text text-xs text-on-surface-variant">Published Oct 12, 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Small Card 1 -->
+<div class="md:col-span-4 bg-surface-container-low rounded-[2rem] p-8 flex flex-col justify-between border border-transparent hover:bg-surface-container-highest transition-colors duration-300 group">
+<div class="flex justify-between items-start mb-8">
+<span class="label-text text-xs text-secondary bg-secondary-container/50 px-3 py-1 rounded-full">Ethical Alignment</span>
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold mb-3 leading-snug">Synthetic Empathy Validation</h3>
+<p class="text-sm text-on-surface-variant mb-6">Measuring affective responses in constrained AGI models.</p>
+<a class="text-sm font-semibold text-secondary hover:text-secondary-dim flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                            Read Paper <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Small Card 2 -->
+<div class="md:col-span-4 bg-surface-container-low rounded-[2rem] p-8 flex flex-col justify-between border border-transparent hover:bg-surface-container-highest transition-colors duration-300 group">
+<div class="flex justify-between items-start mb-8">
+<span class="label-text text-xs text-tertiary bg-tertiary-container/50 px-3 py-1 rounded-full">Topology</span>
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-tertiary">hub</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline text-xl font-bold mb-3 leading-snug">Non-Euclidean Data Structures</h3>
+<p class="text-sm text-on-surface-variant mb-6">Optimizing multi-dimensional weight storage for edge inference.</p>
+<a class="text-sm font-semibold text-tertiary hover:text-tertiary-dim flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                            Read Paper <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Medium Card -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-[2rem] p-8 flex flex-col md:flex-row gap-8 items-center shadow-sm border border-outline-variant/10 hover:shadow-md transition-shadow duration-300">
+<div class="w-full md:w-1/3 aspect-square rounded-[1.5rem] overflow-hidden bg-surface-container">
+<img alt="Server room with soft blue lighting and sleek modern hardware racks" class="w-full h-full object-cover" data-alt="Server room with soft blue lighting and sleek modern hardware racks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5rAnYbN_v5-jl3y5udv7c_jfx-Zhz7o52cyErdxhBUjMW4ozxEgaARy4_ZGymQlnfMa-sBNBSMdE9ujUJPfGkJ7mbysUnDDMQ3wGAPy0gQoXaF5DkjdjvvOWTeuC1S834g1HiQ0xlXDs28bOcpTefjhpPW-c-aUS03NP4j8rjFxj_0UqM5chWe9_sb9F7Z3WPIrHbiNGcIaU7e34LHAAwiQ5NiK5CNLRER9EhastdPos0eFTefH0jNH-Kz7tUVWF3dQkeCNHIhx8"/>
+</div>
+<div class="w-full md:w-2/3 flex flex-col justify-center">
+<span class="label-text text-xs text-primary mb-3">Infrastructure</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Cooling Dynamics for High-Density Tensor Arrays</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">A novel approach to liquid cooling in ultra-dense compute environments, reducing thermal latency by 42%.</p>
+<div class="flex gap-2">
+<span class="bg-surface px-3 py-1 rounded-full text-xs text-on-surface-variant border border-outline-variant/20">Hardware</span>
+<span class="bg-surface px-3 py-1 rounded-full text-xs text-on-surface-variant border border-outline-variant/20">Efficiency</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer from JSON -->
+<footer class="w-full px-12 py-20 grid grid-cols-2 md:grid-cols-4 gap-12 bg-[#f0f3fd] dark:bg-[#0D0F1A] font-['Plus_Jakarta_Sans'] text-sm rounded-t-[3rem] opacity-80 hover:opacity-100 transition-opacity duration-300">
+<div class="col-span-2 md:col-span-1 flex flex-col gap-4">
+<a href="index.html"><span class="text-lg font-bold text-[#742fe5]">Sovereign Intelligence</span></a>
+<p class="text-slate-500 mt-4 leading-relaxed max-w-xs">Pioneering cognitive architectures with luminous restraint.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-[#742fe5] mb-2">Practice Areas</h4>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors" href="solutions/strategic-advisory.html">Strategic Advisory</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors" href="solutions/framework-implementation.html">Framework Implementation</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors" href="solutions/risk-assessment.html">Risk Assessment</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-[#742fe5] mb-2">Intellect</h4>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors" href="methodology.html">Methodology</a>
+<a class="text-[#742fe5] hover:text-[#742fe5] transition-colors" href="research.html">Research</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors" href="insights.html">Insights</a>
+</div>
+<div class="col-span-2 md:col-span-4 mt-12 pt-8 border-t border-outline-variant/10 text-slate-500 text-xs flex justify-between items-center">
+<p>© 2024 Sovereign Intelligence. Engineered with Luminous Restraint.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined hover:text-[#742fe5] cursor-pointer">public</span>
+<span class="material-symbols-outlined hover:text-[#742fe5] cursor-pointer">mail</span>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Methodology - Sovereign Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#4d00ac",
+                    "on-primary": "#fdf7ff",
+                    "secondary-container": "#b4ebff",
+                    "surface-tint": "#742fe5",
+                    "surface-variant": "#dce3f1",
+                    "on-secondary": "#f1faff",
+                    "tertiary-container": "#c9f791",
+                    "surface": "#f8f9ff",
+                    "error-dim": "#770326",
+                    "background": "#f8f9ff",
+                    "on-error": "#fff7f7",
+                    "outline": "#747b87",
+                    "surface-dim": "#d3daea",
+                    "error-container": "#f76a80",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#c2a4ff",
+                    "secondary-fixed-dim": "#84e1ff",
+                    "tertiary-fixed-dim": "#bbe885",
+                    "inverse-on-surface": "#9a9da4",
+                    "on-secondary-fixed-variant": "#00647a",
+                    "on-background": "#2c333d",
+                    "on-surface-variant": "#585f6b",
+                    "on-tertiary": "#eeffd4",
+                    "error": "#ac3149",
+                    "tertiary": "#446914",
+                    "surface-container-high": "#e3e8f5",
+                    "primary-fixed": "#ceb5ff",
+                    "on-primary-fixed-variant": "#5800c2",
+                    "secondary-dim": "#005b6f",
+                    "on-surface": "#2c333d",
+                    "tertiary-fixed": "#c9f791",
+                    "surface-container-low": "#f0f3fd",
+                    "on-tertiary-fixed": "#2c4b00",
+                    "primary-dim": "#681ad9",
+                    "surface-bright": "#f8f9ff",
+                    "on-error-container": "#68001f",
+                    "inverse-surface": "#0b0e14",
+                    "on-secondary-container": "#005a6d",
+                    "tertiary-dim": "#395d06",
+                    "secondary-fixed": "#b4ebff",
+                    "primary-container": "#ceb5ff",
+                    "primary": "#742fe5",
+                    "secondary": "#00687e",
+                    "on-primary-fixed": "#340078",
+                    "inverse-primary": "#a476ff",
+                    "on-tertiary-container": "#3b5f08",
+                    "outline-variant": "#abb2bf",
+                    "surface-container": "#eaeef9",
+                    "on-secondary-fixed": "#004656",
+                    "surface-container-highest": "#dce3f1",
+                    "on-tertiary-fixed-variant": "#446914"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": [
+                            "Plus Jakarta Sans"
+                    ],
+                    "body": [
+                            "Be Vietnam Pro"
+                    ],
+                    "label": [
+                            "Space Grotesk"
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+        }
+        .glow-bg {
+            background: radial-gradient(circle at 50% 50%, rgba(206, 181, 255, 0.1) 0%, transparent 70%);
+        }
+        .btn-primary {
+            background: linear-gradient(to bottom, #742fe5, #681ad9);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #742fe5, #00687e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased relative overflow-x-hidden min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-white/55 backdrop-blur-[20px] saturate-[180%] font-['Plus_Jakarta_Sans'] text-sm tracking-tight rounded-full mt-6 mx-auto w-[92%] max-w-7xl shadow-[0_20px_40px_rgba(116,47,229,0.08)] sticky top-0 z-50 flex justify-between items-center px-8 py-3 transition-all duration-300">
+<a href="index.html"><div class="text-xl font-bold tracking-tighter text-[#742fe5]">Sovereign Intelligence</div></a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300" href="solutions.html">Solutions</a>
+<a class="text-[#742fe5] font-semibold border-b-2 border-[#742fe5] pb-1 hover:text-[#742fe5] transition-all duration-300" href="methodology.html">Methodology</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300" href="research.html">Research</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300" href="insights.html">Insights</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex text-slate-600 hover:text-[#742fe5] transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-[#742fe5] text-white px-6 py-2 rounded-full font-medium scale-95 active:scale-90 transition-all duration-300 hover:bg-[#681ad9]">Connect</button>
+<button class="md:hidden text-[#742fe5]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col w-full relative z-10">
+<!-- Ambient Background Glow -->
+<div class="absolute top-0 left-0 w-full h-[800px] glow-bg -z-10 pointer-events-none"></div>
+<!-- Hero Section -->
+<section class="w-full max-w-7xl mx-auto px-6 pt-32 pb-24 md:pt-40 md:pb-32 flex flex-col items-start relative">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-container text-on-primary-container font-label text-xs tracking-wider uppercase mb-8">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                The Robustness Framework
+            </div>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter leading-[1.1] mb-8 max-w-4xl text-gradient">
+                Architecting certainty in a probabilistic world.
+            </h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed mb-12">
+                Our methodology transcends traditional assessment. We deploy a multi-dimensional framework to quantify, stress-test, and refine autonomous systems across three critical vectors: Security, Skill, and Performance.
+            </p>
+</section>
+<!-- Bento Grid: The Pillars -->
+<section class="w-full max-w-7xl mx-auto px-6 py-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Security Pillar -->
+<div class="glass-panel rounded-xl p-10 flex flex-col justify-between h-full group hover:shadow-[0_20px_40px_rgba(116,47,229,0.12)] transition-all duration-500 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container rounded-full blur-[40px] opacity-20 -mr-10 -mt-10"></div>
+<div>
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-primary mb-8">
+<span class="material-symbols-outlined text-3xl">shield_lock</span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-4">Security</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                            Adversarial resilience at scale. We probe edge cases, injection vulnerabilities, and system boundaries to ensure uncompromised integrity under hostile conditions.
+                        </p>
+</div>
+</div>
+<!-- Skill Pillar -->
+<div class="glass-panel rounded-xl p-10 flex flex-col justify-between h-full md:col-span-2 group hover:shadow-[0_20px_40px_rgba(116,47,229,0.12)] transition-all duration-500 relative overflow-hidden bg-surface-container-lowest">
+<div class="absolute bottom-0 right-0 w-64 h-64 bg-secondary-container rounded-full blur-[60px] opacity-20 -mb-20 -mr-20"></div>
+<div class="flex flex-col md:flex-row gap-8 h-full">
+<div class="flex-1">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary mb-8">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-4">Skill Domain Mastery</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                                Evaluating cognitive depth. We measure reasoning capability, contextual understanding, and domain-specific precision beyond standard benchmarks.
+                            </p>
+<ul class="space-y-3 font-label text-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Logical Consistency</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Context Window Retention</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Zero-Shot Adaptability</li>
+</ul>
+</div>
+<div class="flex-1 rounded-lg overflow-hidden relative min-h-[200px]">
+<img alt="Abstract rendering of a neural network or complex systemic connections" class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="Abstract rendering of complex interconnected nodes and data streams in deep blue and violet tones, soft glow, glassmorphism aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXWAlUpEFGOjwUYDipYIgAaAl1DOY9ya_uypm4CsTdaOhgrKgqoOwatwolEhwGMF599CmQWOtLix2HSG1NGK8H2KhgkEVlt6DELZdUDArriT7tsWBmngZDafsVMtFYWMIHFNdqS8fD-BedPyMBTCgTd63ZoZhaHyMnpaR606oRFZZQufVrg8d1ZSdVkEg9FP9x0nbWcSrTrYG9doyOGKIbWT34J4JlB3ygz6sY0LiY-Pkvmw6nZghoBzDzcVwokM4Z8df2BkUlrNc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+<!-- Performance Pillar -->
+<div class="glass-panel rounded-xl p-10 flex flex-col justify-between h-full md:col-span-3 group hover:shadow-[0_20px_40px_rgba(116,47,229,0.12)] transition-all duration-500 relative overflow-hidden bg-surface-container-low mt-4">
+<div class="flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-tertiary mb-8">
+<span class="material-symbols-outlined text-3xl">speed</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4">Performance Metrics</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg mb-8">
+                                Latency, throughput, and resource optimization. We quantify the physical and computational cost of intelligence to ensure viable real-world deployment.
+                            </p>
+<div class="flex gap-4">
+<div class="bg-surface-container-lowest px-6 py-4 rounded-lg flex-1 text-center">
+<div class="font-label text-primary text-2xl font-bold mb-1">99.9%</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Uptime Validated</div>
+</div>
+<div class="bg-surface-container-lowest px-6 py-4 rounded-lg flex-1 text-center">
+<div class="font-label text-primary text-2xl font-bold mb-1">&lt;50ms</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Target Latency</div>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full relative">
+<!-- Abstract Graphic -->
+<div class="w-full h-64 bg-surface-container-highest rounded-lg relative overflow-hidden flex items-end p-6 gap-2">
+<div class="w-full h-[40%] bg-primary/20 rounded-t-sm relative"><div class="absolute bottom-0 w-full h-full bg-gradient-to-t from-primary/40 to-transparent"></div></div>
+<div class="w-full h-[60%] bg-primary/40 rounded-t-sm relative"><div class="absolute bottom-0 w-full h-full bg-gradient-to-t from-primary/60 to-transparent"></div></div>
+<div class="w-full h-[30%] bg-primary/20 rounded-t-sm relative"><div class="absolute bottom-0 w-full h-full bg-gradient-to-t from-primary/40 to-transparent"></div></div>
+<div class="w-full h-[80%] bg-primary rounded-t-sm shadow-[0_0_20px_rgba(116,47,229,0.3)] relative z-10"><div class="absolute bottom-0 w-full h-full bg-gradient-to-t from-primary to-primary-dim"></div></div>
+<div class="w-full h-[50%] bg-primary/40 rounded-t-sm relative"><div class="absolute bottom-0 w-full h-full bg-gradient-to-t from-primary/60 to-transparent"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f0f3fd] dark:bg-[#0D0F1A] font-['Plus_Jakarta_Sans'] text-sm rounded-t-[3rem] w-full px-12 py-20 grid grid-cols-2 md:grid-cols-4 gap-12 mt-24 relative z-20">
+<div class="col-span-2 md:col-span-1 flex flex-col gap-6">
+<a href="index.html"><div class="text-lg font-bold text-[#742fe5]">Sovereign Intelligence</div></a>
+<p class="text-slate-500 opacity-80 mt-auto">© 2024 Sovereign Intelligence. Engineered with Luminous Restraint.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-slate-800 mb-2">Frameworks</h4>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="solutions/strategic-advisory.html">Strategic Advisory</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="solutions/framework-implementation.html">Framework Implementation</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="solutions/risk-assessment.html">Risk Assessment</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-slate-800 mb-2">Platform</h4>
+<a class="text-[#742fe5] hover:text-[#742fe5] transition-colors opacity-100" href="methodology.html">Methodology</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="research.html">Research</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="insights.html">Insights</a>
+</div>
+</footer>
+</body></html>

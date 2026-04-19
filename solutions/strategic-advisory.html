@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Strategic Advisory - Sovereign Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#4d00ac",
+                        "on-primary": "#fdf7ff",
+                        "secondary-container": "#b4ebff",
+                        "surface-tint": "#742fe5",
+                        "surface-variant": "#dce3f1",
+                        "on-secondary": "#f1faff",
+                        "tertiary-container": "#c9f791",
+                        "surface": "#f8f9ff",
+                        "error-dim": "#770326",
+                        "background": "#f8f9ff",
+                        "on-error": "#fff7f7",
+                        "outline": "#747b87",
+                        "surface-dim": "#d3daea",
+                        "error-container": "#f76a80",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#c2a4ff",
+                        "secondary-fixed-dim": "#84e1ff",
+                        "tertiary-fixed-dim": "#bbe885",
+                        "inverse-on-surface": "#9a9da4",
+                        "on-secondary-fixed-variant": "#00647a",
+                        "on-background": "#2c333d",
+                        "on-surface-variant": "#585f6b",
+                        "on-tertiary": "#eeffd4",
+                        "error": "#ac3149",
+                        "tertiary": "#446914",
+                        "surface-container-high": "#e3e8f5",
+                        "primary-fixed": "#ceb5ff",
+                        "on-primary-fixed-variant": "#5800c2",
+                        "secondary-dim": "#005b6f",
+                        "on-surface": "#2c333d",
+                        "tertiary-fixed": "#c9f791",
+                        "surface-container-low": "#f0f3fd",
+                        "on-tertiary-fixed": "#2c4b00",
+                        "primary-dim": "#681ad9",
+                        "surface-bright": "#f8f9ff",
+                        "on-error-container": "#68001f",
+                        "inverse-surface": "#0b0e14",
+                        "on-secondary-container": "#005a6d",
+                        "tertiary-dim": "#395d06",
+                        "secondary-fixed": "#b4ebff",
+                        "primary-container": "#ceb5ff",
+                        "primary": "#742fe5",
+                        "secondary": "#00687e",
+                        "on-primary-fixed": "#340078",
+                        "inverse-primary": "#a476ff",
+                        "on-tertiary-container": "#3b5f08",
+                        "outline-variant": "#abb2bf",
+                        "surface-container": "#eaeef9",
+                        "on-secondary-fixed": "#004656",
+                        "surface-container-highest": "#dce3f1",
+                        "on-tertiary-fixed-variant": "#446914"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": [
+                            "Plus Jakarta Sans"
+                        ],
+                        "body": [
+                            "Be Vietnam Pro"
+                        ],
+                        "label": [
+                            "Space Grotesk"
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f8f9ff;
+            color: #2c333d;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-label {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .luminous-shadow {
+            box-shadow: 0 20px 40px rgba(116, 47, 229, 0.08);
+        }
+        .glass-panel {
+            background-color: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(20px) saturate(180%);
+            -webkit-backdrop-filter: blur(20px) saturate(180%);
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #742fe5, #681ad9);
+        }
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(116, 47, 229, 0.15);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Ambient Background Glows -->
+<div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+<div class="absolute top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-primary-container opacity-20 blur-[100px]"></div>
+<div class="absolute bottom-[-20%] right-[-10%] w-[60vw] h-[60vw] rounded-full bg-secondary-container opacity-20 blur-[120px]"></div>
+</div>
+<!-- TopNavBar Component -->
+<nav class="sticky top-0 z-50 flex justify-between items-center px-8 py-3 bg-white/55 backdrop-blur-[20px] saturate-[180%] font-['Plus_Jakarta_Sans'] text-sm tracking-tight rounded-full mt-6 mx-auto w-[92%] max-w-7xl shadow-[0_20px_40px_rgba(116,47,229,0.08)] transition-all">
+<div class="text-xl font-bold tracking-tighter text-[#742fe5]">
+            Sovereign Intelligence
+        </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#742fe5] font-semibold border-b-2 border-[#742fe5] pb-1 scale-95 active:scale-90 transition-all duration-300" href="../solutions.html">Solutions</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300 scale-95 active:scale-90" href="../methodology.html">Methodology</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300 scale-95 active:scale-90" href="../research.html">Research</a>
+<a class="text-slate-600 font-medium hover:text-[#742fe5] transition-all duration-300 scale-95 active:scale-90" href="../insights.html">Insights</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-600 hover:text-[#742fe5] transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="btn-gradient text-on-primary px-6 py-2 rounded-full font-medium transition-all duration-300">
+                Connect
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow z-10 relative px-6 md:px-12 lg:px-24 pt-16 pb-32 max-w-screen-2xl mx-auto w-full">
+<!-- Breadcrumb & Secondary Nav Cluster -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-8">
+<div class="space-y-4">
+<nav class="flex text-sm font-label text-on-surface-variant gap-2 items-center">
+<a class="hover:text-primary transition-colors" href="../index.html">Home</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="../solutions.html">Solutions</a>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+<span class="text-primary font-medium">Strategic Advisory</span>
+</nav>
+<h1 class="text-display-lg font-headline font-semibold text-on-surface leading-tight tracking-tight">
+                    Architectural Roadmap &amp;<br/>ROI Modeling
+                </h1>
+</div>
+<div class="glass-panel rounded-full px-2 py-2 flex gap-2 luminous-shadow self-start md:self-end">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-medium text-sm transition-all shadow-[0_4px_12px_rgba(116,47,229,0.2)]">Strategic Advisory</button>
+<button class="px-6 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-highest hover:text-primary font-medium text-sm transition-all">Frameworks</button>
+<button class="px-6 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-highest hover:text-primary font-medium text-sm transition-all">Implementation</button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
+<!-- Hero Card (Span 8) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 lg:p-12 luminous-shadow relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container rounded-full opacity-10 blur-[60px] -translate-y-1/2 translate-x-1/2"></div>
+<div class="flex flex-col h-full justify-between gap-12 relative z-10">
+<div class="space-y-6 max-w-2xl">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-container/30 text-primary text-sm font-label font-medium">
+<span class="material-symbols-outlined text-[18px]">architecture</span>
+                            Core Offering
+                        </div>
+<h2 class="text-4xl font-headline font-semibold text-on-surface tracking-tight leading-snug">
+                            Transforming complex constraints into luminous strategic clarity.
+                        </h2>
+<p class="text-lg text-on-surface-variant leading-relaxed font-body">
+                            Our Strategic Advisory practice bridges the gap between high-level architectural vision and grounded financial reality. We model multiple futures to ensure your technology investments deliver compounding returns.
+                        </p>
+</div>
+<div class="flex gap-4">
+<button class="btn-gradient text-on-primary px-8 py-3 rounded-full font-medium transition-all duration-300 inline-flex items-center gap-2">
+                            Request Assessment
+                            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<button class="bg-surface-container-highest text-primary px-8 py-3 rounded-full font-medium hover:bg-surface-dim transition-all duration-300">
+                            Download Manifesto
+                        </button>
+</div>
+</div>
+</div>
+<!-- ROI Metrics Side Card (Span 4) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl p-8 luminous-shadow flex flex-col gap-8">
+<h3 class="font-headline font-medium text-on-surface text-xl">Projected Outcomes</h3>
+<div class="space-y-6">
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-outline-variant/10">
+<div class="text-sm font-label text-on-surface-variant mb-2">Average CAPEX Reduction</div>
+<div class="text-4xl font-headline font-bold text-primary">24%</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-outline-variant/10">
+<div class="text-sm font-label text-on-surface-variant mb-2">Time to Value Velocity</div>
+<div class="text-4xl font-headline font-bold text-secondary">1.8x</div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg p-6 shadow-sm border border-outline-variant/10">
+<div class="text-sm font-label text-on-surface-variant mb-2">Architectural Debt Resolved</div>
+<div class="text-4xl font-headline font-bold text-tertiary">~40%</div>
+</div>
+</div>
+</div>
+<!-- Image/Visual Anchor (Span 12) -->
+<div class="md:col-span-12 rounded-xl overflow-hidden h-[400px] relative luminous-shadow">
+<img alt="Architectural vision" class="w-full h-full object-cover" data-alt="abstract architectural glass structures reflecting soft blue and violet light creating a utopian technology atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwKiX_knHhcriFIe8xuht-XKoOX2T03H0JXiojbe3rFVuzfljEXs4R0KHxOG0tFxwyzSb-CtmoVs-TU7hqhuV02Tn9QZaJ84eUXHuYNfq-NHfbotXcITWVq38okskZBPZqu9gV8tM1TvxldvNGlBFgNnFZDBt7nAZ4Z2le0QfGGoTvUrQ_ZtTY0aWvmg13bjNyDqliT3wFX2QBFcRKzKh2XQAIqrcz5p3xdjx_dJLuB3XQDfUIGT3ZxDOJg3Nm0-X3IlgJ-5eP7G4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8 right-8">
+<h3 class="text-on-primary font-headline text-2xl font-medium max-w-3xl">Visualizing the integration of decentralized nodes within enterprise legacy structures.</h3>
+</div>
+</div>
+<!-- Methodology Steps (Span 12, Grid inner) -->
+<div class="md:col-span-12 bg-surface-container-lowest rounded-xl p-12 luminous-shadow">
+<div class="flex flex-col md:flex-row justify-between items-start mb-12 gap-6">
+<h2 class="text-3xl font-headline font-semibold text-on-surface">The Engagement Lifecycle</h2>
+<p class="text-on-surface-variant max-w-md text-right font-body">A rigorous, multi-phased approach to de-risking your most ambitious technological transformations.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Subtle connecting line behind steps (visible on md+) -->
+<div class="hidden md:block absolute top-8 left-12 right-12 h-px bg-surface-variant z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col gap-6">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border-4 border-surface-container-lowest flex items-center justify-center text-primary font-headline font-bold text-xl shadow-sm">
+                            01
+                        </div>
+<div>
+<h4 class="font-headline font-semibold text-lg text-on-surface mb-3">Discovery &amp; Topography</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Mapping existing architectural constraints, latent technical debt, and immediate business imperatives.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col gap-6">
+<div class="w-16 h-16 rounded-full bg-primary text-on-primary border-4 border-surface-container-lowest flex items-center justify-center font-headline font-bold text-xl shadow-sm">
+                            02
+                        </div>
+<div>
+<h4 class="font-headline font-semibold text-lg text-on-surface mb-3">ROI Modeling &amp; Scenarios</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Financial engineering applied to technical roadmaps. Quantifying the cost of inaction versus strategic pivot.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col gap-6">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border-4 border-surface-container-lowest flex items-center justify-center text-primary font-headline font-bold text-xl shadow-sm">
+                            03
+                        </div>
+<div>
+<h4 class="font-headline font-semibold text-lg text-on-surface mb-3">Blueprint Synthesis</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">Delivering actionable architectural documents, migration paths, and vendor-agnostic stack recommendations.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-[#f0f3fd] dark:bg-[#0D0F1A] rounded-t-[3rem] w-full px-12 py-20 grid grid-cols-2 md:grid-cols-4 gap-12 font-['Plus_Jakarta_Sans'] text-sm relative z-20">
+<div class="col-span-2 md:col-span-1 space-y-6">
+<div class="text-lg font-bold text-[#742fe5]">
+                Sovereign Intelligence
+            </div>
+<p class="text-slate-500 max-w-xs">
+                © 2024 Sovereign Intelligence. Engineered with Luminous Restraint.
+            </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-bold text-on-surface mb-2">Capabilities</span>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="strategic-advisory.html">Strategic Advisory</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="framework-implementation.html">Framework Implementation</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="risk-assessment.html">Risk Assessment</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-bold text-on-surface mb-2">Knowledge</span>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="../methodology.html">Methodology</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="../research.html">Research</a>
+<a class="text-slate-500 hover:text-[#742fe5] transition-colors opacity-80 hover:opacity-100" href="../insights.html">Insights</a>
+</div>
+</footer>
+</body></html>

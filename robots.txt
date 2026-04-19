@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://sovereignintelligence.ai/sitemap.xml
+
+# Disallow admin/private paths (add as needed)
+# Disallow: /admin/
+# Disallow: /private/
